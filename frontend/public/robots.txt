@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Sitemap is generated into dist/robots.txt during build when VITE_SITE_URL is set

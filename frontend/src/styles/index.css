@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: auto; } /* Lenis will control smooth scrolling in Phase 4 */
+  body { @apply bg-white font-sans text-ink antialiased; }
+  h1, h2, h3, h4 { @apply font-display; }
+  ::selection { background: #800020; color: #FFFFFF; }
+  :focus-visible { outline: 2px solid #800020; outline-offset: 4px; }
+  .on-dark :focus-visible { outline-color: #FFFFFF; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-[1440px] px-6 md:px-12; }
+  .section-y { @apply py-24 md:py-36; }
+  .h-display { @apply font-display font-light leading-[0.95] tracking-tight text-[clamp(3rem,9vw,8.5rem)]; }
+  .h-section { @apply font-display font-light leading-[1.02] tracking-tight text-[clamp(2.25rem,5vw,4.5rem)]; }
+  .text-lead { @apply max-w-[60ch] text-lg leading-relaxed text-muted; }
+}

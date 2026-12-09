@@ -1,0 +1,2 @@
+# Netlify: send unknown paths to the app (existing files, such as the prerendered pages, win first)
+/*    /index.html   200
